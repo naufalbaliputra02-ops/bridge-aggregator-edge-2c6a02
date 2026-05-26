@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=1280,height=800">
+<title>Bridge Aggregator</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,sans-serif;background:#080c1a;color:#e2e8f0;padding:32px}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+h1{font-size:24px;background:linear-gradient(90deg,#818cf8,#60a5fa,#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+.stat{border-radius:12px;padding:20px;text-align:center;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.06)}
+.stat .val{font-size:28px;font-weight:700}
+.stat .lbl{font-size:12px;color:#64748b;margin-top:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{border-radius:12px;padding:20px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.06)}
+.card h3{font-size:14px;color:#94a3b8;margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{color:#64748b;text-align:left;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+td{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.04)}
+.green{color:#34d399}.blue{color:#60a5fa}.purple{color:#818cf8}.yellow{color:#fbbf24}
+.route{display:flex;align-items:center;gap:8px;font-size:12px}
+.route .hop{padding:4px 10px;background:rgba(129,140,248,.15);border-radius:6px;color:#818cf8}
+.route .arrow{color:#64748b}
+</style></head>
+<body>
+<div class="header"><h1>🌉 Cross-Chain Bridge Aggregator</h1><span style="color:#818cf8;font-size:12px">Powered by MiMo AI · 15 chains · Best routes in real-time</span></div>
+<div class="stats">
+<div class="stat"><div class="val" style="color:#818cf8">15</div><div class="lbl">Chains</div></div>
+<div class="stat"><div class="val" style="color:#34d399">$0.42</div><div class="lbl">Avg Fee Saved</div></div>
+<div class="stat"><div class="val" style="color:#60a5fa">2.1s</div><div class="lbl">Route Calc</div></div>
+<div class="stat"><div class="val" style="color:#fbbf24">99.8%</div><div class="lbl">Success Rate</div></div>
+</div>
+<div class="grid2">
+<div class="card"><h3>🔀 Best Routes</h3>
+<table><tr><th>From → To</th><th>Best Route</th><th>Fee</th><th>Time</th></tr>
+<tr><td>ETH → ARB</td><td><div class="route"><span class="hop">Stargate</span><span class="arrow">→</span>LayerZero</div></td><td class="green">$0.18</td><td>2m</td></tr>
+<tr><td>ARB → OP</td><td><div class="route"><span class="hop">Across</span></div></td><td class="green">$0.12</td><td>4m</td></tr>
+<tr><td>ETH → SOL</td><td><div class="route"><span class="hop">Wormhole</span><span class="arrow">→</span>Mayan</div></td><td class="green">$0.35</td><td>1m</td></tr>
+<tr><td>BASE → LINEA</td><td><div class="route"><span class="hop">LI.FI</span><span class="arrow">→</span>Hop</div></td><td class="green">$0.08</td><td>3m</td></tr>
+</table></div>
+<div class="card"><h3>📊 Protocol Performance</h3>
+<div style="font-size:13px">
+<div style="display:flex;justify-content:space-between;margin-bottom:8px"><span>Stargate V2</span><span class="green">$0.12-0.35</span></div>
+<div style="height:4px;background:rgba(255,255,255,.06);border-radius:2px;margin-bottom:12px"><div style="width:85%;height:100%;background:#818cf8;border-radius:2px"></div></div>
+<div style="display:flex;justify-content:space-between;margin-bottom:8px"><span>Across Protocol</span><span class="green">$0.08-0.22</span></div>
+<div style="height:4px;background:rgba(255,255,255,.06);border-radius:2px;margin-bottom:12px"><div style="width:72%;height:100%;background:#60a5fa;border-radius:2px"></div></div>
+<div style="display:flex;justify-content:space-between;margin-bottom:8px"><span>LI.FI Jumper</span><span class="green">$0.06-0.28</span></div>
+<div style="height:4px;background:rgba(255,255,255,.06);border-radius:2px;margin-bottom:12px"><div style="width:90%;height:100%;background:#34d399;border-radius:2px"></div></div>
+<div style="display:flex;justify-content:space-between;margin-bottom:8px"><span>LayerZero OFT</span><span class="green">$0.18-0.55</span></div>
+<div style="height:4px;background:rgba(255,255,255,.06);border-radius:2px;margin-bottom:12px"><div style="width:65%;height:100%;background:#fbbf24;border-radius:2px"></div></div>
+</div></div>
+</div></body></html>
